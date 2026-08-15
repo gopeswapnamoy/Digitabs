@@ -43,6 +43,9 @@ export function ProjectCard({
       type="button"
       className={clsx(
         "group relative block w-full text-left",
+        // The grid is 4 columns below md, so each card spans a full row there;
+        // the md: spans below restore the staggered desktop layout unchanged.
+        "col-span-4",
         layout === "featured" && "md:col-span-8",
         layout === "wide" && "md:col-span-6 md:mt-32",
         layout === "compact" && "md:col-span-5 md:col-start-8"
