@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Digitabs Live Preview Sample</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #090a0e;
+        --surface: #111319;
+        --text: #f2f2f0;
+        --muted: #8c8f98;
+        --accent: #6ef3d6;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background:
+          linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+          linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+          var(--bg);
+        background-size: 96px 96px;
+        color: var(--text);
+        font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+      }
+
+      main {
+        display: grid;
+        min-height: 100vh;
+        grid-template-columns: minmax(220px, 0.8fr) 1.2fr;
+        gap: clamp(24px, 4vw, 72px);
+        padding: clamp(32px, 6vw, 90px);
+      }
+
+      h1 {
+        margin: 0;
+        max-width: 620px;
+        font-size: clamp(54px, 12vw, 138px);
+        line-height: 0.82;
+        letter-spacing: 0;
+      }
+
+      p {
+        max-width: 440px;
+        color: var(--muted);
+        font-size: 18px;
+        line-height: 1.55;
+      }
+
+      .panel {
+        align-self: center;
+        border: 1px solid rgba(242, 242, 240, 0.12);
+        background: var(--surface);
+        padding: 24px;
+      }
+
+      .metric {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 18px;
+        border-top: 1px solid rgba(242, 242, 240, 0.1);
+        padding: 22px 0;
+      }
+
+      .metric span {
+        color: var(--accent);
+        font-family: ui-monospace, monospace;
+      }
+
+      @media (max-width: 760px) {
+        main {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section>
+        <p>DIGITABS / LIVE SAMPLE</p>
+        <h1>WEBSITE AS PRODUCT.</h1>
+        <p>
+          This local page proves that live websites, videos, and still previews
+          render inside the same project frame.
+        </p>
+      </section>
+      <section class="panel" aria-label="Sample interface panel">
+        <div class="metric"><span>01</span><strong>Frictionless preview layer</strong></div>
+        <div class="metric"><span>02</span><strong>Data-driven project switching</strong></div>
+        <div class="metric"><span>03</span><strong>Responsive motion shell</strong></div>
+      </section>
+    </main>
+  </body>
+</html>

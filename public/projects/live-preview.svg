@@ -1,0 +1,18 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1000" fill="#0A0B0F"/>
+  <rect x="112" y="116" width="1376" height="768" rx="18" fill="#111319" stroke="#F2F2F0" stroke-opacity=".12"/>
+  <rect x="156" y="178" width="376" height="650" rx="8" fill="#0D0F14"/>
+  <rect x="580" y="178" width="360" height="300" rx="8" fill="#15191E"/>
+  <rect x="982" y="178" width="360" height="300" rx="8" fill="#101418"/>
+  <rect x="580" y="528" width="762" height="300" rx="8" fill="#0E1116"/>
+  <path d="M200 256H436" stroke="#6EF3D6" stroke-opacity=".72" stroke-width="6"/>
+  <path d="M200 310H445" stroke="#F2F2F0" stroke-opacity=".18" stroke-width="10"/>
+  <path d="M200 346H380" stroke="#F2F2F0" stroke-opacity=".1" stroke-width="10"/>
+  <path d="M631 260H820" stroke="#F2F2F0" stroke-opacity=".2" stroke-width="10"/>
+  <path d="M631 304H880" stroke="#F2F2F0" stroke-opacity=".1" stroke-width="10"/>
+  <path d="M1038 260H1228" stroke="#F2F2F0" stroke-opacity=".2" stroke-width="10"/>
+  <path d="M1038 304H1278" stroke="#F2F2F0" stroke-opacity=".1" stroke-width="10"/>
+  <path d="M630 615C732 550 829 666 940 603C1040 546 1131 551 1268 643" stroke="#6EF3D6" stroke-opacity=".55" stroke-width="3"/>
+  <circle cx="1270" cy="642" r="9" fill="#6EF3D6"/>
+  <text x="155" y="88" fill="#F2F2F0" font-family="Arial, sans-serif" font-size="24" letter-spacing="6">LIVE WEBSITE FALLBACK</text>
+</svg>

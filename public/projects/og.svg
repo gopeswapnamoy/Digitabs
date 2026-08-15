@@ -1,0 +1,9 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0A0B0F"/>
+  <path d="M80 115H1120" stroke="#F2F2F0" stroke-opacity=".1"/>
+  <path d="M80 515H1120" stroke="#F2F2F0" stroke-opacity=".1"/>
+  <path d="M120 158H1080V472H120V158Z" fill="#111319" stroke="#F2F2F0" stroke-opacity=".12"/>
+  <text x="120" y="280" fill="#F2F2F0" font-family="Arial, sans-serif" font-size="96" font-weight="700">DIGITABS</text>
+  <text x="124" y="346" fill="#B7FF5E" font-family="Arial, sans-serif" font-size="30" letter-spacing="8">DIGITAL EXPERIENCES</text>
+  <text x="124" y="409" fill="#8C8F98" font-family="Arial, sans-serif" font-size="26">High-performance websites for ambitious brands.</text>
+</svg>

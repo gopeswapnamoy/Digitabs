@@ -1,0 +1,20 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1000" fill="#0C0D10"/>
+  <path d="M0 742C221 647 411 670 570 758C740 852 914 865 1096 757C1248 667 1418 650 1600 716V1000H0V742Z" fill="#151813"/>
+  <path d="M119 145H1480" stroke="#F2F2F0" stroke-opacity=".08"/>
+  <path d="M119 855H1480" stroke="#F2F2F0" stroke-opacity=".08"/>
+  <path d="M280 110V890" stroke="#F2F2F0" stroke-opacity=".05"/>
+  <path d="M800 110V890" stroke="#F2F2F0" stroke-opacity=".05"/>
+  <path d="M1320 110V890" stroke="#F2F2F0" stroke-opacity=".05"/>
+  <circle cx="800" cy="468" r="210" fill="#B7FF5E" fill-opacity=".07"/>
+  <circle cx="800" cy="468" r="154" stroke="#B7FF5E" stroke-opacity=".22"/>
+  <path d="M704 235H896L929 671H671L704 235Z" fill="#191B18" stroke="#F2F2F0" stroke-opacity=".16"/>
+  <path d="M743 284H857L876 622H724L743 284Z" fill="#0F100E" stroke="#B7FF5E" stroke-opacity=".22"/>
+  <path d="M772 225C775 169 824 169 828 225" stroke="#F2F2F0" stroke-opacity=".28" stroke-width="8" stroke-linecap="round"/>
+  <text x="120" y="214" fill="#F2F2F0" font-family="Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="0">SUNNATI</text>
+  <text x="122" y="270" fill="#8C8F98" font-family="Arial, sans-serif" font-size="22" letter-spacing="7">ATTAR / SAMPLE PREVIEW</text>
+  <text x="1194" y="774" fill="#F2F2F0" font-family="Arial, sans-serif" font-size="40" font-weight="700">RITUAL COMMERCE</text>
+  <text x="1197" y="820" fill="#8C8F98" font-family="Arial, sans-serif" font-size="18">Video poster fallback</text>
+  <path d="M128 655H380" stroke="#B7FF5E" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M1220 196H1478" stroke="#B7FF5E" stroke-opacity=".32" stroke-width="2"/>
+</svg>

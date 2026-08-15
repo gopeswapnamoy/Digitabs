@@ -1,0 +1,18 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1000" fill="#0B0B0D"/>
+  <rect x="118" y="124" width="565" height="752" fill="#151312"/>
+  <rect x="742" y="124" width="740" height="352" fill="#E8D79B" fill-opacity=".12"/>
+  <rect x="742" y="524" width="350" height="352" fill="#10131A"/>
+  <rect x="1132" y="524" width="350" height="352" fill="#171512"/>
+  <path d="M174 199H549" stroke="#E8D79B" stroke-opacity=".68" stroke-width="3"/>
+  <path d="M174 260H575" stroke="#F2F2F0" stroke-opacity=".2" stroke-width="12"/>
+  <path d="M174 314H485" stroke="#F2F2F0" stroke-opacity=".1" stroke-width="12"/>
+  <path d="M174 750H448" stroke="#F2F2F0" stroke-opacity=".18" stroke-width="10"/>
+  <path d="M806 242H1100" stroke="#F2F2F0" stroke-opacity=".25" stroke-width="14"/>
+  <path d="M806 298H1218" stroke="#F2F2F0" stroke-opacity=".12" stroke-width="12"/>
+  <circle cx="1295" cy="300" r="86" fill="#E8D79B" fill-opacity=".14" stroke="#E8D79B" stroke-opacity=".42"/>
+  <path d="M816 700H1002" stroke="#E8D79B" stroke-opacity=".52" stroke-width="5"/>
+  <path d="M1198 682H1396" stroke="#F2F2F0" stroke-opacity=".18" stroke-width="10"/>
+  <text x="118" y="82" fill="#F2F2F0" font-family="Arial, sans-serif" font-size="24" letter-spacing="6">IMAGE PREVIEW</text>
+  <text x="118" y="932" fill="#8C8F98" font-family="Arial, sans-serif" font-size="22">Replace this SVG with a real project screenshot when ready.</text>
+</svg>
