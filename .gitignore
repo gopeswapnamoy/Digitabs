@@ -12,3 +12,4 @@ pnpm-debug.log*
 *.tsbuildinfo
 dev-server*.log
 .freebuff/
+Video Files/
