@@ -16,7 +16,7 @@ export default function Home() {
     url: siteConfig.url,
     email: siteConfig.email,
     description: siteConfig.description,
-    sameAs: [siteConfig.instagram, siteConfig.linkedin],
+    sameAs: [siteConfig.instagram],
     areaServed: "Worldwide",
     serviceType: [
       "Website Design",

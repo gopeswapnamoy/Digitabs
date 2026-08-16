@@ -7,8 +7,7 @@ import { siteConfig } from "@/lib/site";
 export function Footer() {
   const links = [
     { label: "Instagram", href: siteConfig.instagram },
-    { label: "Email", href: `mailto:${siteConfig.email}` },
-    { label: "LinkedIn", href: siteConfig.linkedin }
+    { label: "Email", href: `mailto:${siteConfig.email}` }
   ];
 
   return (
